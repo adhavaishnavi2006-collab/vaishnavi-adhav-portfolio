@@ -30,5 +30,5 @@ Open `index.html` in a web browser.
 
 ## Links
 
-- GitHub repository: Add after creating it
-- Live website: Add after deployment
+- GitHub repository:  https://github.com/adhavaishnavi2006-collab/vaishnavi-adhav-portfolio
+- Live website :  https://adhavaishnavi2006-collab.github.io/vaishnavi-adhav-portfolio/
